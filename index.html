@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+    
+    <h1 class="text-7xl text-center text-white text-shadow-red-500 text-shadow-lg font-bold">Pokemon List</h1>
+
+    <header class="">
+        <div class="poki">
+            <input type="text" class="w-[250px] h-[50px] rounded-lg text-black bg-white " id="search" placeholder="    search your pokemon">
+            <select name="" id="" class="w-[250px] h-[50px] rounded-lg text-black bg-white ">
+                <option value="">all</option>
+                <option value="">all</option>
+                <option value="">all</option>
+            </select>
+            <select name="" class="w-[250px] h-[50px] rounded-lg text-black bg-white " id="select">
+                <option value="sort">A-Z</option>
+                <option value="sort">Z-A</option>
+            </select>
+            <button class="w-[250px] h-[50px] rounded-lg text-black bg-green-500 border-black " id="button">search</button>
+        </div>
+     </header>
+     <main>
+        <section>
+            <div class="container">
+                <ul class="" id="ota">
+
+                </ul>
+            </div>
+        </section>
+     </main>
+
+    <ul class="flex flex-wrap gap-6 justify-center mt-6" id="list"></ul>
+    <!-- <div class="poki">
+        <input type="text" class="inp" id="search" placeholder="search your pokemon">
+        <select name="" id="">
+            <option value="">all</option>
+            <option value="">all</option>
+            <option value="">all</option>
+        </select>
+        <select name="" id="">
+            <option value="sort">A-Z</option>
+            <option value="sort">Z-A</option>
+        </select>
+        
+    </div> -->
+
+    <script src="./pokemons.js"></script>
+    <script src="./main.js"></script>
+</body>
+</html>
